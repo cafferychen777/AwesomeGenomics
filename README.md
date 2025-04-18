@@ -179,6 +179,7 @@ some competitors: __[py]__ [awesome single cell](https://github.com/seandavi/awe
 ### Expression
 
 - [novosparc](https://github.com/rajewsky-lab/novosparc): reconstruct 3D disposition from scRNAseq and some known location+expression atlases
+- __[py/R]__ [mLLMCelltype](https://github.com/cafferychen777/mLLMCelltype): An iterative multi-LLM consensus framework for cell type annotation in single-cell RNA sequencing data, significantly improving annotation accuracy
 
 
 
