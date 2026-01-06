@@ -178,6 +178,7 @@ some competitors: __[py]__ [awesome single cell](https://github.com/seandavi/awe
 
 ### Expression
 
+- [ChatSpatial](https://github.com/cafferychen777/ChatSpatial): MCP server enabling spatial transcriptomics analysis via natural language. Integrates 60+ methods including SpaGCN, Cell2location, LIANA+, CellRank for spatial domains, deconvolution, cell communication, and trajectory analysis.
 - [novosparc](https://github.com/rajewsky-lab/novosparc): reconstruct 3D disposition from scRNAseq and some known location+expression atlases
 
 
